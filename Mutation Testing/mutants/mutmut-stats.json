@@ -1,0 +1,44 @@
+{
+    "tests_by_mangled_function_name": {
+        "calculator.x_add": [
+            "test_calculator.py::test_add"
+        ],
+        "calculator.x_subtract": [
+            "test_calculator.py::test_subtract"
+        ],
+        "calculator.x_multiply": [
+            "test_calculator.py::test_multiply"
+        ],
+        "calculator.x_divide": [
+            "test_calculator.py::test_divide"
+        ]
+    },
+    "duration_by_test": {
+        "test_calculator.py::test_add": 0.00035849999403581023,
+        "test_calculator.py::test_subtract": 0.0004964999970979989,
+        "test_calculator.py::test_multiply": 0.001212499977555126,
+        "test_calculator.py::test_divide": 0.0006831000209785998
+    },
+    "stats_time": 1.375,
+    "function_hashes": {
+        "calculator.x_add": "69377952c761",
+        "calculator.x_subtract": "1dd694a181be",
+        "calculator.x_multiply": "2a45e9245901",
+        "calculator.x_divide": "e1e1f2c70a88"
+    },
+    "function_dependencies": {},
+    "config_fingerprint": {
+        "test_execution": "2e38e77b22c3",
+        "test_selection": "29ae2e006080",
+        "timeout": "d3052321fdc3",
+        "type_check": "2e38e77b22c3",
+        "mutant_generation": "2e38e77b22c3"
+    },
+    "watched_file_hashes": {
+        "pyproject.toml": "0a3272f93f4a"
+    },
+    "git_commit": null,
+    "test_file_hashes": {
+        "test_calculator.py": "c583c903d48d"
+    }
+}
